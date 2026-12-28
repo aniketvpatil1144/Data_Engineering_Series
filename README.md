@@ -1,6 +1,6 @@
 # 🛠️ Data Engineering Series
 
-**30 hand-drawn style PDF study notes · 402 pages** – a complete path from Linux and SQL to Spark, streaming, lakehouses, cloud platforms, reliability and system design.
+**34 hand-drawn style PDF study notes · 503 pages** – a complete path from Linux and SQL to Spark, streaming, lakehouses, cloud platforms, reliability and system design.
 
 Most code in these notes was actually run (Python, DuckDB SQL, Bash, Git, dbt, PySpark, Spark Structured Streaming, Delta Lake, Iceberg, OpenTofu), and the outputs shown are real. Cloud-only services (Databricks, Azure, GCP, Kafka clusters) are shown as you'd write them. Simulated data is labelled.
 
@@ -90,6 +90,17 @@ Most code in these notes was actually run (Python, DuckDB SQL, Bash, Git, dbt, P
 | 28 | [Data Pipelines for AI & ML](./Data_Pipelines_for_AI_Notes_Aniket_Patil.pdf) | 10 | What AI systems need from data engineering, the RAG ingestion pipeline, structure-aware chunking, embeddings and vector search, incremental re-indexing, retrieval evaluation with recall@k and MRR, point-in-time feature joins, feature stores, training data deduplication and governance |
 | 29 | [Data System Design](./Data_System_Design_Notes_Aniket_Patil.pdf) | 9 | A repeatable interview framework, back-of-the-envelope estimation, four worked designs (real-time quick-commerce analytics, clickstream, CDC lakehouse, ML feature platform), common deep dives, technology choices, practice prompts and a self-review checklist |
 | 30 | [Data Engineering Interview Guide](./Data_Engineering_Interview_Guide_Notes_Aniket_Patil.pdf) | 10 | Interview rounds and a 6-week plan, SQL patterns solved (top-N, latest state, streaks, sessions), Python coding problems, a data modelling walkthrough, rapid-fire concept questions, STAR stories, resume bullets, portfolio projects and questions to ask |
+
+### Bonus: platform deep dives
+
+Longer notes on specific platforms, from the earlier quick-notes collection.
+
+| # | Note | Pages | What it covers |
+|---|---|---|---|
+| 31 | [PySpark](./PySpark_Notes_Aniket_Patil.pdf) | 26 | How Spark runs code, DataFrames, joins, windows, Spark SQL, partitions, UDFs, tuning, Delta basics, a mini pipeline project – real Spark outputs |
+| 32 | [AWS for Data](./AWS_for_Data_Notes_Aniket_Patil.pdf) | 26 | S3 data lakes, IAM, Glue Data Catalog, Athena, Redshift, Lambda, streaming, Step Functions and EventBridge, security, cost, reference architectures |
+| 33 | [Microsoft Fabric](./Microsoft_Fabric_Notes_Aniket_Patil.pdf) | 24 | OneLake, lakehouse vs warehouse, Data Factory and Dataflow Gen2, Spark notebooks, Delta, Direct Lake, Real-Time Intelligence, capacities, Git/CI-CD, DP-600 |
+| 34 | [Cloud Data Warehouses: Snowflake & BigQuery](./Cloud_Data_Warehouse_Notes_Snowflake_BigQuery_Aniket_Patil.pdf) | 25 | Snowflake architecture and credits, BigQuery slots and pricing, loading, SQL differences, partitioning and clustering, semi-structured data, time travel, security, cost |
 
 ---
 
